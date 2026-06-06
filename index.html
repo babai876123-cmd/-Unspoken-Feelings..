@@ -1,0 +1,50 @@
+
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To My Apon Na Hoa Aponjon</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff758c,#ff7eb3);color:white;text-align:center;overflow-x:hidden}
+.wrap{padding:20px}
+.box{max-width:900px;margin:auto;background:rgba(255,255,255,.15);padding:20px;border-radius:20px}
+.slider{position:relative;width:320px;height:420px;margin:20px auto}
+.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:20px;opacity:0;animation:show 24s infinite}
+.slide:nth-child(1){animation-delay:0s;}.slide:nth-child(2){animation-delay:2s;}.slide:nth-child(3){animation-delay:4s;}.slide:nth-child(4){animation-delay:6s;}.slide:nth-child(5){animation-delay:8s;}.slide:nth-child(6){animation-delay:10s;}.slide:nth-child(7){animation-delay:12s;}.slide:nth-child(8){animation-delay:14s;}.slide:nth-child(9){animation-delay:16s;}.slide:nth-child(10){animation-delay:18s;}.slide:nth-child(11){animation-delay:20s;}.slide:nth-child(12){animation-delay:22s;}
+@keyframes show{0%{opacity:0}5%{opacity:1}15%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.heart{position:fixed;bottom:-20px;animation:up 8s linear infinite}
+@keyframes up{from{transform:translateY(0)}to{transform:translateY(-110vh)}}
+</style></head><body>
+<div class="wrap">
+<h1>🌙 To My Apon Na Hoa Aponjon ❤️</h1>
+<div class="slider"><img src="img1.jpg" class="slide">
+<img src="img2.jpg" class="slide">
+<img src="img3.jpg" class="slide">
+<img src="img4.jpg" class="slide">
+<img src="img5.jpg" class="slide">
+<img src="img6.jpg" class="slide">
+<img src="img7.jpg" class="slide">
+<img src="img8.jpg" class="slide">
+<img src="img9.jpg" class="slide">
+<img src="img10.jpg" class="slide">
+<img src="img11.jpg" class="slide">
+<img src="img12.jpg" class="slide"></div>
+<div class="box">
+<h2>Happy Birthday Anu 🎂</h2>
+<p>Amar apon na hoa aponjon, hoyto tomar jibone amar kono special jayga nei, kintu amar kichu special wishes sobsomoy tomake ghirei thake.</p>
+<p>Some people become special without even trying, and you are one of them.</p>
+<p>Tomar hashi, tomar simplicity, ar tomar presence sobsomoy mon bhalo kore dey. Ei notun bochor tomar jibone anuk onek happiness, success, good health ar countless reasons to smile.</p>
+<p><b>Happy Birthday, amar apon na hoa aponjon. ❤️</b></p>
+<p><b>With Best Wishes,<br>— Saheb ❤️</b></p>
+<audio controls autoplay loop><source src="music.mp3" type="audio/mpeg"></audio>
+</div>
+</div>
+<script>
+for(let i=0;i<25;i++){
+ let h=document.createElement('div');
+ h.className='heart';
+ h.innerHTML='❤️';
+ h.style.left=Math.random()*100+'vw';
+ h.style.animationDelay=(Math.random()*8)+'s';
+ document.body.appendChild(h);
+}
+</script>
+</body></html>
